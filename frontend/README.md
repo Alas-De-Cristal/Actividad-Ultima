@@ -1,0 +1,1 @@
+Frontend mínimo React. Ejecutar npm install y npm start.
